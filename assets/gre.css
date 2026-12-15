@@ -1,0 +1,21 @@
+.gq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.gq .meta{font-size:.78rem;color:var(--muted);margin-bottom:6px}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{display:flex;gap:10px;align-items:center;width:100%;text-align:left;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}
+.opt b{flex:0 0 26px;height:26px;border:1.5px solid currentColor;border-radius:50%;display:grid;place-items:center;font-size:.8rem}
+.multi .opt b{border-radius:6px}
+.opt.sel{border-color:var(--accent);background:var(--blue-bg)}
+.opt.right{border-color:var(--green-bd);background:var(--green-bg)}.opt.wrong{border-color:var(--red-bd);background:var(--red-bg)}
+.opt:disabled{cursor:default}
+.sol{margin-top:10px;padding:10px 12px;border-left:4px solid var(--accent);background:var(--blue-bg);border-radius:8px}
+.gfig{max-width:520px;margin:8px auto}.gfig figcaption{text-align:center;font-size:.85rem;color:var(--muted)}
+.gfig svg{display:block;width:100%;height:auto;color:var(--text);background:var(--bg);border-radius:10px}
+.gfig .ttl{text-align:center;font-weight:700;font-size:.92rem}.gfig table{min-width:0}
+.pal{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.pal button{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+.pal .done{background:var(--blue-bg);border-color:var(--accent)}.pal .flag{border:2px solid #f59e0b}.pal .cur{background:var(--accent);color:#fff}
+.go{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:9px 18px;font:inherit;cursor:pointer}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.calc{max-width:240px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;margin:8px 0}
+.calc output{display:block;text-align:right;font-size:1.3rem;padding:6px;overflow:auto;min-height:2.4rem}
+.calc div{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
